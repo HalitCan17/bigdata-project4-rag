@@ -1,0 +1,6 @@
+docling
+langchain>=1,<2
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+chromadb
